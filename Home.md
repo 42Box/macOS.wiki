@@ -6,6 +6,15 @@
 
 ## 우리가 왜 macOS 10.15.7 버전에 맞춰서 개발해야하는가 ?
 - [Why?](https://github.com/42Box/macOS/wiki/macos-version)
+- [MacOS 10.15.6 release](https://developer.apple.com/documentation/macos-release-notes/macos-catalina-10_15_6-release-notes)
+- [MacOS 10.15.7 Catalina 최신버전](https://support.apple.com/ko-kr/HT211947)
+
+## XCode
+- [XCode 12.3](https://developer.apple.com/documentation/xcode-release-notes/xcode-12_3-release-notes#Resolved-Issues)
+
+## Swift
+- [Swift](https://www.swift.org/download/#snapshots)
+- [Swift 5.3.2](https://github.com/apple/swift/releases/tag/swift-5.3.2-RELEASE)
 
 ## Git-Flow 
 
@@ -27,4 +36,8 @@
 
 ## Auto Layout Guide
 
-- [Visual Format Language] (https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/VisualFormatLanguage.html#//apple_ref/doc/uid/TP40010853-CH27-SW1)
+- [Visual Format Language](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/VisualFormatLanguage.html#//apple_ref/doc/uid/TP40010853-CH27-SW1)
+
+## Human Interface Guideline
+
+- [HIG](https://developer.apple.com/design/human-interface-guidelines/)
